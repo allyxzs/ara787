@@ -1,0 +1,18 @@
+[package]
+name = "ara787"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 787 SSE & Streams — fluxos de eventos do servidor, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara787"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara787"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
